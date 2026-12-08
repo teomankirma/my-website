@@ -53,6 +53,7 @@
     "vite": "^7.3.8"
   },
   "overrides": {
+    "cross-spawn": "7.1.2",
     "ajv-keywords": {
       "ajv": "^8.17.1"
     }
